@@ -23,4 +23,6 @@ class AuthController extends Controller
 
         return redirect('/register')->with('success', 'Account aangemaakt!');
     }
+
+      
 }
