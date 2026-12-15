@@ -9,7 +9,7 @@
 <form action="/register" method="POST">
     @csrf
 
-    <h1>⚽ Schoolvoetbal</h1>
+    <h1>⚽schoolvoetbal</h1>
 
     <label for="name">Naam</label>
     <input type="text" id="name" name="name" placeholder="Voer je naam in">
